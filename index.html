@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+    <link rel="stylesheet" href="style.css" class="css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Gamer sign-up form</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  </head>
+  <body>
+    <div class="container">
+      <div class="left">
+        <div class="logo">
+          <img src="./assets/images/logo.svg" alt="logo" />
+          <p>[0]/5 ready</p>
+        </div>
+        <div class="title">
+          <h1><span>//</span> Join the nexus</h1>
+          <p>Initialize your NEONCORE identity</p>
+        </div>
+        <div class="operator">
+          <div class="optitle">
+            <p>Operator ID</p>
+            <p class="counter">[<span class="counting">0</span>]/5 ready</p>
+            <h3 class="state-m">Unassigned</h3>
+          </div>
+          <h3 class="state-l">Unassigned</h3>
+          <ul>
+            <li>
+              <p class="li-left">callsign</p>
+              <p class="li-right">bending</p>
+            </li>
+            <li>
+              <p class="li-left">email</p>
+              <p class="li-right">bending</p>
+            </li>
+            <li>
+              <p class="li-left">passwrd</p>
+              <p class="li-right">bending</p>
+            </li>
+            <li>
+              <p class="li-left">confirm</p>
+              <p class="li-right">bending</p>
+            </li>
+            <li>
+              <p class="li-left">terms</p>
+              <p class="li-right">required</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <form class="form">
+        <div class="form2">
+          <img
+            src="assets/images/icon-hex-check.svg"
+            alt="success"
+            class="success"
+          />
+          <div class="suctalk">
+            <h3><span>//</span> handshake complete</h3>
+            <p>
+              Operator <span class="finalName"></span> provisioned. Your account
+              is ready.
+            </p>
+          </div>
+          <input type="button" value="continue to log in" />
+        </div>
+        <div class="ftitle">
+          <p>new operator</p>
+          <p>all fields required</p>
+        </div>
+        <div class="formbody">
+          <div class="formname">
+            <label for="fname"><span class="arrow">></span> callsign</label>
+
+            <div class="input-wrapper">
+              <input
+                type="text"
+                name="fname"
+                id="fname"
+                class="callsign"
+                placeholder="e.g. Vortex_07"
+                aria-describedby="fname-hint"
+              />
+
+              <span class="ed">
+                <img
+                  src="assets/images/icon-tick-20.svg"
+                  alt="right"
+                  class="callsign-done"
+                />
+              </span>
+            </div>
+
+            <small id="fname-hint" class="formname-hint"
+              >3-20 characters: letters, numbers, _ or -</small
+            >
+          </div>
+
+          <div class="formemail">
+            <label for="femail"><span class="arrow">></span> email</label>
+
+            <div class="input-wrapper">
+              <input
+                type="email"
+                name="femail"
+                id="femail"
+                placeholder="you@example.com"
+              />
+
+              <span class="ed">
+                <img
+                  src="assets/images/icon-tick-20.svg"
+                  alt="right"
+                  class="email-done"
+                />
+              </span>
+            </div>
+          </div>
+          <div class="formpass">
+            <label for="fpass"><span class="arrow">></span> password</label>
+            <div class="input-wrapper">
+              <input
+                type="password"
+                name="fpass"
+                id="fpass"
+                aria-describedby="pass"
+              />
+              <span class="ed">
+                <img
+                  src="assets/images/icon-tick-20.svg"
+                  alt="right"
+                  class="pass-done"
+                />
+                <img
+                  src="assets/images/icon-eye.svg"
+                  alt="eye"
+                  class="pass-eye"
+                />
+              </span>
+            </div>
+            <div class="strength">
+              <div class="s0"></div>
+              <div class="s1"></div>
+              <div class="s2"></div>
+              <div class="s3"></div>
+            </div>
+            <small id="fname">at least 8 characters</small>
+          </div>
+          <div class="formconpass">
+            <label for="fcon"
+              ><span class="arrow">></span> confirm password</label
+            >
+            <div class="input-wrapper">
+              <input
+                type="password"
+                name="fpass"
+                id="conpass"
+                aria-describedby="pass"
+              />
+              <span class="ed">
+                <img
+                  src="assets/images/icon-tick-20.svg"
+                  alt="right"
+                  class="confirm-done"
+                />
+                <img
+                  src="assets/images/icon-eye.svg"
+                  alt="eye"
+                  class="con-eye"
+                />
+              </span>
+            </div>
+          </div>
+          <div class="formcheckbox">
+            <input
+              type="checkbox"
+              class="inputcheck"
+              name="fcheck"
+              id="fcheck"
+              value="checkbox"
+            />
+            <div class="newcheck">
+              <div class="checkbox"></div>
+            </div>
+            <label for="fcheck" class="labelcheck"
+              >I accept the <a href="http://terms">Terms</a> and
+              <a href="http://Privacy Policy">Privacy Policy</a>.</label
+            >
+          </div>
+          <input type="submit" value="Initialize account" class="submit" />
+          <p class="log">Already an operator? <a href="">log in</a></p>
+        </div>
+      </form>
+    </div>
+
+    <footer class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="#">Your Name Here</a>.
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
