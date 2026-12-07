@@ -478,6 +478,9 @@ small {
   .log {
     font-size: clamp(8px, 5vw, 12px);
   }
+  body::before {
+    right: 0;
+  }
 }
 
 /* Tablet */
